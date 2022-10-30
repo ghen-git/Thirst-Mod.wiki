@@ -1,0 +1,1 @@
+Welcome to the Thirst Mod wiki, a collection of every gameplay mechanic introduced by the mod. If something is missing or incomprehensible, feel free to leave suggestions in the [issues](https://github.com/ghen-git/Thirst-Mod/issues).

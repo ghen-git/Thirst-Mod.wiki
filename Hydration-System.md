@@ -8,7 +8,7 @@ The **thirst bar** is located above the hunger bar, and indicates a player's lev
 If [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) is installed, the bar will also show the **exhaustion** and "**quenchness**" levels.
 
 ### Hydration depletion
-A player will get thirsty by performing physical activities like sprinting, swimming, jumping, or mining blocks. The speed at which a player gets thirstier is influenced by the temperature and humidity of the biome the player is currently in.
+A player will get thirsty by performing physical activities like sprinting, swimming, jumping, or mining blocks. The speed at which a player gets thirstier is influenced by the temperature and humidity of the biome the player is currently in. To learn more, visit the [temperature](https://github.com/ghen-git/Thirst-Mod/wiki/Temperature) page.
 
 Hydration will also deplete if the player is healing.
 

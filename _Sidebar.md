@@ -11,8 +11,8 @@
 - [Brewing and Fermenting](https://github.com/ghen-git/Thirst-Mod/wiki/Brewing-and-Fermenting)
 
 ### Config
+- [Introduction](https://github.com/ghen-git/Thirst-Mod/wiki/Introduction)
 - [Adding/editing items with hydration values](https://github.com/ghen-git/Thirst-Mod/wiki/Adding-and-editing-items-with-hydration-values)
-- [Other configurables](https://github.com/ghen-git/Thirst-Mod/wiki/Other-configurables)
 
 ### For devs
 - [Environment Setup](https://github.com/ghen-git/Thirst-Mod/wiki/Environment-Setup)

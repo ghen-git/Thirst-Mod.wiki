@@ -7,3 +7,5 @@
 
 ### Purity
 - [Water Purity](https://github.com/ghen-git/Thirst-Mod/wiki/Water-Purity)
+- [Purification](https://github.com/ghen-git/Thirst-Mod/wiki/Purification)
+- [Brewing and Fermenting](https://github.com/ghen-git/Thirst-Mod/wiki/Brewing-and-Fermenting)

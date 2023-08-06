@@ -16,3 +16,6 @@ Hydration will also deplete if the player is healing.
 Hydration can be restored by drinking water-based liquids or (in smaller quantities) by eating foods that contain water (mostly fruits, stews, and some vegetables).
 
 By default, a player can quench their thirst just by consuming items, but an option in the config allows for the player to be able to `shift right-click` a running or still water block, and restore a small amount of hydration. 
+
+### Slowing down dehydration
+If the player has the **Fire Resistance** effect, they will not lose hydration. Wearing **Fire Protection** armor also slows it down.

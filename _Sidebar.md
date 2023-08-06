@@ -13,6 +13,7 @@
 ### Config
 - [Config Introduction](https://github.com/ghen-git/Thirst-Mod/wiki/Config-Introduction)
 - [Adding/editing items with hydration values](https://github.com/ghen-git/Thirst-Mod/wiki/Adding-and-editing-items-with-hydration-values)
+- [Adding/editing items with keywords](https://github.com/ghen-git/Thirst-Mod/wiki/Adding-and-editing-items-with-keywords)
 
 ### For devs
 - [Environment Setup](https://github.com/ghen-git/Thirst-Mod/wiki/Environment-Setup)

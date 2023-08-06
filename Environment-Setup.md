@@ -4,21 +4,23 @@ If you're a dev, and you'd like to get access to this mod's methods to add hydra
 I still have no clue what goes on inside that file, but by using **CurseMaven** you can get this mod as one of the libs.
 
 Add CurseMaven's repository to your repositories
-    
-    repositories {
-        maven {
-            url "https://cursemaven.com"
-            content {
-                includeGroup "curse.maven"
-            }
+```gradle
+repositories {
+     maven {
+        url "https://cursemaven.com"
+        content {
+            includeGroup "curse.maven"
         }
     }
+}
+```
 
 and add this mod to your dependencies
-
-    dependencies {
-        implementation fg.deobf("curse.maven:thirst-was-taken-679270:file-id")
-    }
+```gradle
+dependencies {
+    implementation fg.deobf("curse.maven:thirst-was-taken-679270:file-id")
+}
+```
 
 The first number there is CurseForge's mod id, and you need to change `file-id` to the number at the end of the url `https://www.curseforge.com/minecraft/mc-mods/thirst-was-taken/files/...`, which corresponds to CurseForge's page of the file you want to use.
 

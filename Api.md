@@ -8,29 +8,48 @@ The player will still be able to overwrite your changes by editing the config.
 ### The WaterPurity class
 This class contains a lot of methods relative to purity.
 
-`addContainer(ContainerWithPurity container)`
+```java 
+addContainer(ContainerWithPurity container)
+```
 > During the `CommonSetup`, you can call this method to register a `ContainerWithPurity`, meaning an item that has an empty counterpart and can (but not necessarily) harvest water from a water block. 
 
-`ItemStack getFilledContainer(ItemStack container, boolean fromFilled)`
+
+```java 
+ItemStack getFilledContainer(ItemStack container, boolean fromFilled)
+```
 > Given an `ItemStack`, if the item is a `ContainerWithPurity`, returns the filled equivalent of the water container given in input. The second parameter specifies if the container inputted is the empty or filled version.
 
-`boolean isWaterFilledContainer(ItemStack item)`
+```java 
+boolean isWaterFilledContainer(ItemStack item)
+```
 > Returns if the item is a filled water container.
 
-`boolean isEmptyWaterContainer(ItemStack item)`
+```java 
+boolean isEmptyWaterContainer(ItemStack item)
+```
 > Returns if the item is an empty water container.
 
-`int getPurity(ItemStack item)` and `int getPurity(FluidStack fluid)`
+```java 
+int getPurity(ItemStack item) & int getPurity(FluidStack fluid)
+```
 > Returns the purity level [0-3] of an `ItemStack` or a `FluidStack`
 
-`boolean hasPurity(ItemStack item)` and `boolean hasPurity(FluidStack fluid)`
+```java 
+boolean hasPurity(ItemStack item) & boolean hasPurity(FluidStack fluid)
+```
 > Returns whether the item or fluid has a purity value in its tag.
 
-`ItemStack addPurity(ItemStack item, int purity)` and `FluidStack addPurity(FluidStack fluid, int purity)`
+```java 
+ItemStack addPurity(ItemStack item, int purity) and FluidStack addPurity(FluidStack fluid, int purity)
+```
 > Sets the specified purity of the item or fluid by adding it to its tag.
 
-`String getPurityText(int purity)`
+```java 
+String getPurityText(int purity)
+```
 > Returns the text string corresponding to the inputted purity (already translated in the language selected by the player).
 
-`int getPurityColor(int purity)`
+```java 
+int getPurityColor(int purity)
+```
 > Returns the decimal color value corresponding to the inputted purity.
